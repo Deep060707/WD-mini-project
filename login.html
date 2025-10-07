@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Charusat Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/k/assets/css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><div class="container header-inner"><a href="/k/index.html" class="logo"><span>Charusat Travel</span></a><button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button><nav id="primary-nav" class="primary-nav" aria-label="Primary"><ul><li><a href="/k/index.html">Home</a></li><li><a href="/k/about.html">About</a></li><li><a href="/k/destinations.html">Destinations</a></li><li><a href="/k/tours.html">Tours</a></li><li><a href="/k/events.html">Events</a></li><li><a href="/k/contact.html">Contact</a></li><li><a href="/k/faq.html">FAQ</a></li><li class="has-submenu"><a href="/k/login.html" aria-current="page">Account</a><ul class="submenu"><li><a href="/k/login.html" aria-current="page">Login</a></li><li><a href="/k/register.html">Register</a></li><li><a href="/k/dashboard.html">Dashboard</a></li><li><a href="/k/profile.html">Profile</a></li></ul></li><li class="highlight"><a href="/k/admin.html">Admin</a></li></ul></nav></div></header>
+    <main id="main" class="site-main container">
+        <section class="content">
+            <h1>Login</h1>
+            <form class="card" method="post" action="/k/process_login.php">
+                <label>Email or Username<input type="text" name="username" required></label>
+                <label>Password<input type="password" name="password" required></label>
+                <label style="display:flex;align-items:center;gap:8px"><input type="checkbox" name="remember"> Remember me</label>
+                <button class="cta" type="submit">Sign In</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><div><strong>Charusat Travel</strong><p>Your trusted travel partner.</p></div><nav aria-label="Footer"><ul class="footer-nav"><li><a href="/k/sitemap.html">Sitemap</a></li><li><a href="/k/privacy.html">Privacy</a></li><li><a href="/k/terms.html">Terms</a></li></ul></nav><p class="copyright">&copy; <span id="year"></span> Charusat Travel. All rights reserved.</p></div></footer>
+    <script src="/k/assets/js/main.js" defer></script>
+</body>
+</html>
+
